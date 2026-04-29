@@ -1,0 +1,38 @@
+# Виртуальное окружение (НЕ ЗАЛИВАТЬ!)
+venv/
+.venv/
+env/
+.env/
+
+# Файлы Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+
+# База данных (важно! у тебя же SQLite)
+*.db
+*.sqlite3
+db.sqlite3-journal
+
+# Логи и временные файлы
+*.log
+*.tmp
+
+# Файлы PyInstaller (если делал EXE)
+build/
+dist/
+*.spec
+
+# Папки IDE (PyCharm)
+.idea/
+.vscode/
+*.iml
+
+# Файлы Flask
+instance/
+.webassets-cache
+
+# Файлы с секретами (мало ли)
+.env
+*.pem
